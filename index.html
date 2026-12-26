@@ -1,6 +1,84 @@
 <!doctype html>
+<html lang="en">
+<head>
 <meta charset="utf-8">
-<title>Redirecting…</title>
-<link rel="canonical" href="https://al-maisan.github.io/bcfail/">
-<meta http-equiv="refresh" content="0; url=/bcfail/">
-<a href="/bcfail/">Continue to /bcfail/</a>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<title>al-maisan: projects and contact</title>
+<meta name="description" content="Open-source projects by al-maisan: anarchy, node-tracker, gmt-mail, newsagent, aiproxy and their build infrastructure. Contact.">
+<link rel="canonical" href="https://al-maisan.github.io/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <h1>al-maisan</h1>
+  <p class="lead">Open-source projects and contact.</p>
+  <nav aria-label="Sections">
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+<main id="main">
+  <section id="projects" aria-labelledby="projects-h">
+    <h2 id="projects-h">Projects</h2>
+
+    <h3 id="tools-h">Tools and services</h3>
+    <ul class="cards" aria-labelledby="tools-h">
+      <li>
+        <h4><a href="https://github.com/al-maisan/anarchy" rel="noopener noreferrer">anarchy</a></h4>
+        <p>Self-hosted booking page for CalDAV calendars. In development, not ready for real use yet.</p>
+        <p class="meta"><span>Go</span> <span>AGPL-3.0-or-later</span></p>
+      </li>
+      <li>
+        <h4><a href="https://github.com/al-maisan/node-tracker" rel="noopener noreferrer">node-tracker</a></h4>
+        <p>Alerts you on Telegram when your Bitcoin node falls behind the chain tip, and when it catches up. Single static Go binary; daemon, cron or systemd timer.</p>
+        <p class="meta"><span>Go</span> <span>GPL-3.0-only</span></p>
+      </li>
+      <li>
+        <h4><a href="https://github.com/al-maisan/gmt-mail" rel="noopener noreferrer">gmt-mail</a></h4>
+        <p>Send personalized bulk emails (mail merge) from the terminal over SMTP with TLS.</p>
+        <p class="meta"><span>Go</span> <span>GPL-3.0</span></p>
+      </li>
+      <li>
+        <h4><a href="https://github.com/al-maisan/newsagent" rel="noopener noreferrer">newsagent</a></h4>
+        <p>Watches tech news and your X timeline; Claude-ranked updates via Telegram.</p>
+        <p class="meta"><span>Go</span></p>
+      </li>
+      <li>
+        <h4><a href="https://github.com/al-maisan/aiproxy" rel="noopener noreferrer">aiproxy</a></h4>
+        <p>Primary-first, OpenAI-compatible LLM proxy that falls back to a secondary provider when quota is exhausted.</p>
+        <p class="meta"><span>Go</span> <span>Apache-2.0</span></p>
+      </li>
+    </ul>
+
+    <h3 id="infra-h">Infrastructure</h3>
+    <ul class="cards" aria-labelledby="infra-h">
+      <li>
+        <h4><a href="https://github.com/al-maisan/ci" rel="noopener noreferrer">ci</a></h4>
+        <p>Shared GitHub Actions workflows for al-maisan Go repos.</p>
+        <p class="meta"><span>Shell</span> <span>GPL-3.0</span></p>
+      </li>
+      <li>
+        <h4><a href="https://github.com/al-maisan/homebrew-tap" rel="noopener noreferrer">homebrew-tap</a></h4>
+        <p>Homebrew tap for gmt-mail and node-tracker.</p>
+        <p class="meta"><span>Ruby</span></p>
+      </li>
+    </ul>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-h">
+    <h2 id="contact-h">Contact</h2>
+    <ul class="contact">
+      <li><span>GitHub</span> <a href="https://github.com/al-maisan" rel="noopener noreferrer">https://github.com/al-maisan</a></li>
+    </ul>
+  </section>
+</main>
+<footer>
+  <p>One static page: no scripts, no cookies, no third-party requests. <a href="https://github.com/al-maisan/al-maisan.github.io" rel="noopener noreferrer">Source</a></p>
+</footer>
+</body>
+</html>
