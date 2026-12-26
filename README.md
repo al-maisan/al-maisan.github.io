@@ -36,7 +36,7 @@ GitHub Pages publishes this repo with the "Deploy from a branch" setting:
 There is no workflow file and no build step of our own in this repo. Every
 push to `main` starts GitHub's own `pages build and deployment` run. It has a
 `Build with Jekyll` step (the repo has no `.nojekyll` file), and Jekyll copies
-these three files as they are. The site is live when the run is green (the
+the files as they are. This `README.md` is published too, at `/README.md`. The site is live when the run is green (the
 last one took under a minute).
 
 Check the current setting and the last build:
@@ -56,7 +56,7 @@ cd al-maisan.github.io
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-Open <http://127.0.0.1:8000/>. It serves the same three files as the
+Open <http://127.0.0.1:8000/>. It serves the same files as the
 published site.
 
 ## Change the site
