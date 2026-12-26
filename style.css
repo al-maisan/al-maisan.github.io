@@ -1,0 +1,54 @@
+:root {
+  --bg: #faf9f6; --card: #ffffff; --text: #1c1b19; --muted: #57544e;
+  --line: #d9d6cf; --link: #0a55a3; --focus: #b3470a;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #14161a; --card: #1c1f25; --text: #e7e5e0; --muted: #aeaba3;
+    --line: #353a44; --link: #8dbbff; --focus: #ffb86b;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  margin: 0 auto; padding: 2.5rem 1.25rem 3rem; max-width: 46rem;
+  background: var(--bg); color: var(--text);
+  font: 1rem/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+h1 { margin: 0; font-size: 2rem; line-height: 1.2; letter-spacing: -0.01em; }
+h2 { margin: 2.75rem 0 0; padding-bottom: 0.35rem; border-bottom: 1px solid var(--line); font-size: 1.3rem; }
+h3 {
+  margin: 1.5rem 0 0.6rem; color: var(--muted);
+  font-size: 0.8rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
+}
+h4 { margin: 0; font-size: 1.05rem; }
+p { margin: 0.35rem 0 0; }
+a { color: var(--link); text-underline-offset: 0.15em; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; border-radius: 2px; }
+code, .meta { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+code { font-size: 0.9em; }
+.lead, .note, footer { color: var(--muted); }
+nav { display: flex; gap: 1.25rem; margin-top: 0.9rem; }
+.skip { position: absolute; left: -999rem; }
+.skip:focus { position: static; display: inline-block; margin-bottom: 1rem; }
+ul { margin: 0; padding: 0; list-style: none; }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: 0.75rem; }
+.cards li {
+  display: flex; flex-direction: column; padding: 0.9rem 1rem;
+  background: var(--card); border: 1px solid var(--line); border-radius: 8px;
+}
+.meta { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: auto; padding-top: 0.7rem; font-size: 0.78rem; color: var(--muted); }
+.meta span { padding: 0.05rem 0.45rem; border: 1px solid var(--line); border-radius: 999px; }
+.contact { margin-top: 0.9rem; }
+.contact li { display: flex; flex-wrap: wrap; gap: 0 0.75rem; padding: 0.3rem 0; }
+.contact span { flex: 0 0 5.5rem; color: var(--muted); }
+.contact a, .note a { overflow-wrap: anywhere; }
+.note { margin-top: 1rem; font-size: 0.92rem; }
+footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line); font-size: 0.88rem; }
+@media (max-width: 30rem) {
+  body { padding-top: 1.75rem; }
+  h1 { font-size: 1.65rem; }
+  .contact span { flex-basis: 100%; }
+  .contact li { padding: 0.4rem 0; }
+}
