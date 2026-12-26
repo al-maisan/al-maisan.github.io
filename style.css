@@ -28,7 +28,7 @@ a:hover { text-decoration-thickness: 2px; }
 a:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; border-radius: 2px; }
 code, .meta { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
 code { font-size: 0.9em; }
-.lead, .note, footer { color: var(--muted); }
+.lead, footer { color: var(--muted); }
 nav { display: flex; gap: 1.25rem; margin-top: 0.9rem; }
 .skip { position: absolute; left: -999rem; }
 .skip:focus { position: static; display: inline-block; margin-bottom: 1rem; }
@@ -43,8 +43,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .contact { margin-top: 0.9rem; }
 .contact li { display: flex; flex-wrap: wrap; gap: 0 0.75rem; padding: 0.3rem 0; }
 .contact span { flex: 0 0 5.5rem; color: var(--muted); }
-.contact a, .note a { overflow-wrap: anywhere; }
-.note { margin-top: 1rem; font-size: 0.92rem; }
+.contact a { overflow-wrap: anywhere; }
 footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line); font-size: 0.88rem; }
 @media (max-width: 30rem) {
   body { padding-top: 1.75rem; }
